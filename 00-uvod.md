@@ -4,12 +4,12 @@
 
 ## O tomto komentári
 
-Komentár vznikol **výhradne z miestne dostupných materiálov** — konsolidovaného znenia zo štátneho portálu [Slov-Lex](https://www.slov-lex.sk/) (znenie účinné od **10. 1. 2026**). Judikatúra bude doplnená neskôr, rovnako ako u sesterských komentárov na [github.com/LexaurinTheDog](https://github.com/LexaurinTheDog).
+Komentár vznikol **výhradne z miestne dostupných materiálov** — konsolidovaného znenia zo štátneho portálu [Slov-Lex](https://www.slov-lex.sk/) (znenie účinné od **10. 1. 2026**). Komentár bol aktualizovaný na znenie účinné od 10. 1. 2026; žiadne komentované ustanovenie sa obsahovo nezmenilo, preto neboli prepracované žiadne ustanovenia. Ku dňu aktualizácie (23. 12. 2026) Slov-Lex neeviduje žiadne budúce znenie zákona. Judikatúra bude doplnená neskôr, rovnako ako u sesterských komentárov na [github.com/LexaurinTheDog](https://github.com/LexaurinTheDog).
 
 ## Základné údaje
 
 - **Číslo:** 39/2015 Z. z., **Účinnosť od:** 1. apríla 2015
-- **Konsolidované znenie k:** 10. 1. 2026, **Zdroj:** [slov-lex.sk](https://www.slov-lex.sk/)
+- **Konsolidované znenie účinné od:** 10. 1. 2026 (posledná zmena zákonom č. 187/2025 Z. z.), **Zdroj:** [slov-lex.sk](https://static.slov-lex.sk/static/SK/ZZ/2015/39/20260110.html) ([PDF](https://static.slov-lex.sk/static/pdf/SK/ZZ/2015/39/ZZ_2015_39_20260110.pdf))
 
 ## Metóda
 
