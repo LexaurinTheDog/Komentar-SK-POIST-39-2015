@@ -1,0 +1,13 @@
+# Judikatúra citovaná v komentári (POIST-39-2015)
+
+Tento priečinok obsahuje rozhodnutia citované v komentári — 3 rozhodnutia, 4 citácie pri 3 z 216 komentovaných ustanovení.
+
+**Metóda:** Judikatúra pochádza výhradne z miestnych zdrojov (lokálne kópie rozhodnutí Najvyššieho súdu SR a Najvyššieho správneho súdu SR). Citované sú doslovné pasáže z odôvodnenia; pri rozhodnutiach so zverejnenou právnou vetou je uvedená aj tá. Pri každom rozhodnutí je odkaz na znenie predpisu účinné ku dňu rozhodnutia — staršie rozhodnutia mohli vychádzať z odlišného znenia. Platí zásada: radšej neuviesť nič, než uviesť nepriliehavé alebo neisté — ustanovenia bez vhodnej judikatúry v miestnych zdrojoch preto žiadnu citáciu nemajú.
+
+| Súd | Sp. zn. | Dátum | Forma | Citované pri | Súbor |
+|---|---|---|---|---|---|
+| NS SR | [1Cdo/166/2017](NS-SR-1Cdo-166-2017.md) | 30. 4. 2018 | rozsudok | § 4 | [NS-SR-1Cdo-166-2017.md](NS-SR-1Cdo-166-2017.md) |
+| NS SR | [4ObdoG/1/2024](NS-SR-4ObdoG-1-2024.md) | 22. 12. 2025 | uznesenie | § 159; § 161 | [NS-SR-4ObdoG-1-2024.md](NS-SR-4ObdoG-1-2024.md) |
+| NSS SR | [19SVs/3/2025](NSS-SR-19SVs-3-2025.md) | 18. 2. 2026 | rozsudok | § 4 | [NSS-SR-19SVs-3-2025.md](NSS-SR-19SVs-3-2025.md) |
+
+**Ustanovenia bez judikatúry z miestnych zdrojov (213):** § 1, § 2, § 3, § 5, § 6, § 7, § 8, § 9, § 10, § 11, § 12, § 13, § 14, § 15, § 16, § 17, § 18, § 19, § 20, § 21, § 22, § 23, § 24, § 25, § 26, § 27, § 28, § 29, § 30, § 31, § 32, § 33, § 34, § 35, § 36, § 37, § 38, § 39, § 40, § 41, § 42, § 43, § 44, § 45, § 46, § 47, § 48, § 49, § 50, § 51, § 52, § 53, § 54, § 55, § 56, § 57, § 58, § 59, § 60, § 61, § 62, § 63, § 64, § 64a, § 65, § 66, § 67, § 68, § 69, § 70, § 70a, § 71, § 72, § 73, § 74, § 75, § 76, § 77, § 78, § 79, § 80, § 80a, § 80b, § 81, § 82, § 83, § 84, § 85, § 86, § 87, § 88, § 89, § 90, § 91, § 92, § 93, § 94, § 95, § 96, § 97, § 98, § 99, § 100, § 101, § 102, § 103, § 104, § 105, § 106, § 107, § 108, § 109, § 110, § 111, § 112, § 113, § 114, § 115, § 116, § 117, § 118, § 119, § 120, § 121, § 122, § 123, § 124, § 125, § 126, § 127, § 128, § 129, § 130, § 131, § 132, § 133, § 134, § 135, § 136, § 137, § 138, § 139, § 140, § 141, § 142, § 143, § 144, § 145, § 146, § 147, § 148, § 149, § 150, § 151, § 152, § 153, § 154, § 155, § 156, § 157, § 158, § 160, § 162, § 163, § 164, § 165, § 166, § 167, § 168, § 169, § 170, § 171, § 172, § 173, § 174, § 175, § 176, § 177, § 178, § 179, § 180, § 181, § 182, § 183, § 184, § 185, § 186, § 187, § 188, § 189, § 190, § 191, § 192, § 193, § 194, § 195, § 196, § 197, § 198, § 199, § 200, § 201, § 202, § 203, § 204, § 205, § 205a, § 205b, § 205ba, § 205c, § 206, § 207, § 207a
