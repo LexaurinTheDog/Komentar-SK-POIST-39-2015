@@ -14,7 +14,7 @@ Vyťažené boli 4 judikatúrne tézy z 3 miestnych rozhodnutí.
 
 ### [§ 4](01-chapter.md)
 
-- *NS SR* [1Cdo/166/2017](judikatura/NS-SR-1Cdo-166-2017.md) ([plný text](https://www.nsud.sk/data/att/ed6/684777.3e7984.pdf)) — 30. 4. 2018, rozsudok, citovaná pasáž
+- *NS SR* [1Cdo/166/2017](judikatura/NS-SR-1Cdo-166-2017.md) ([plný text](https://www.nsud.sk/data/att/ed6/684777.3e7984.pdf)) — 30. 4. 2018, uznesenie, citovaná pasáž
   > „Organizačná zložka zahraničnej právnickej osoby, t. j. aj pobočka poisťovne z iného členského štátu nemá procesnú subjektivitu podľa § 61 CSP (predtým § 19 O.s.p.), pretože nemá spôsobilosť mať práva a povinnosti v zmysle § 18 ods. 1 a 2 OZ. Procesnú subjektivitu (spôsobilosť mať práva a povinnosti) má v zmysle konštantnej judikatúry len zahraničná právnická osoba a nie jej organizačná zložka a to aj napriek tomu, že je zapísaná v obchodnom registri.“
 - *NSS SR* [19SVs/3/2025](judikatura/NSS-SR-19SVs-3-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/80ade755-a4ad-4455-8a49-87f5284e6b9c)) — 18. 2. 2026, rozsudok, citovaná pasáž
   > „Poisťovne podnikajúce podľa zákona č. 39/2015 Z. z. o poisťovníctve si tiež samy upravujú poistné podmienky, kde určujú podmienky poistného plnenia a podrobnosti o jeho výške. Podľa § 4 ods. 13 zákona č. 39/ 2015 Z. z. musia poisťovne rešpektovať zásady poistnej matematiky a štatistiky, čo znamená, že takisto nie sú pri tvorbe svojich podmienok úplne slobodné.“
